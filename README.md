@@ -2,7 +2,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-shixuanaa11-181717?style=flat-square&logo=github)](https://github.com/shixuanaa11)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Xuan%20A-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/xuan-a-335791379/)
-[![Crispix](https://img.shields.io/badge/Live-Crispix-111111?style=flat-square)](https://www.crispix.fun/zh)
+[![Crispix Agent](https://img.shields.io/badge/Live-Crispix%20Agent-111111?style=flat-square)](https://www.crispix.fun/zh)
 [![SKULint](https://img.shields.io/badge/Open%20Source-SKULint-16a34a?style=flat-square)](https://github.com/shixuanaa11/SKU-Lint)
 
 I'm a 21-year-old junior undergrad, **Indie Hacker**, and **Full-Stack Developer** 💻. Earlier this year, I interned as an AI R&D Intern at a robotics tech company, where I built Agent systems and worked on robotics software features 🤖.
@@ -18,7 +18,7 @@ I sit somewhere between an **Indie Developer** and an **AI Product Manager** —
 
 ### 🚀 Shipped
 
-- **[Crispix](https://www.crispix.fun/zh)** ✨ — An AI Design Agent web app built solo from scratch and shipped to production.
+- **[Crispix Agent](https://www.crispix.fun/zh)** ✨ — An AI Agent platform built and customized on top of JD's open-source agent framework **JoyAgent-JDGenie**, shipped to production.
 
 ---
 
@@ -44,7 +44,7 @@ I sit somewhere between an **Indie Developer** and an **AI Product Manager** —
 - **[SKULint](https://github.com/shixuanaa11/SKU-Lint)** 🔍 —— 用来检测和优化电商商品图合规问题的小工具，**完全免费且开源**。各大平台规则五花八门，市面上一直缺少真正精准排查问题的实用工具，非常欢迎试用、帮我测出 Bug，或直接提 [Issue](https://github.com/shixuanaa11/SKU-Lint/issues) 告诉我还缺什么功能！
 
 #### 🚀 做过的项目
-- **[Crispix](https://www.crispix.fun/zh)** ✨ —— 我从零独立开发并已上线的 AI 设计 Agent 网页应用。
+- **[Crispix Agent](https://www.crispix.fun/zh)** ✨ —— 基于京东开源智能体框架 **JoyAgent-JDGenie** 二次开发并已上线的 AI 智能体平台。
 
 > 💬 如果你想聊 AI 产品、技术，或者有任何真诚的反馈，随时欢迎来找我交流！
 
