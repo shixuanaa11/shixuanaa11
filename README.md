@@ -1,7 +1,9 @@
 ## 👋 Hi, I'm Axuan
 
 [![GitHub](https://img.shields.io/badge/GitHub-shixuanaa11-181717?style=flat-square&logo=github)](https://github.com/shixuanaa11)
+[![X](https://img.shields.io/badge/X-@axuan65-000000?style=flat-square&logo=x)](https://x.com/axuan65)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Xuan%20A-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/xuan-a-335791379/)
+[![Gmail](https://img.shields.io/badge/Email-xa64350%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:xa64350@gmail.com)
 [![Crispix Agent](https://img.shields.io/badge/Project-Crispix%20Agent-111111?style=flat-square&logo=github)](https://github.com/shixuanaa11/Crispix-Agent)
 [![SKULint](https://img.shields.io/badge/Open%20Source-SKULint-16a34a?style=flat-square)](https://github.com/shixuanaa11/SKU-Lint)
 
@@ -25,7 +27,9 @@ I sit somewhere between an **Indie Developer** and an **AI Product Manager** —
 ### 🔗 Connect with Me
 
 - **GitHub**: [@shixuanaa11](https://github.com/shixuanaa11)
+- **X (Twitter)**: [@axuan65](https://x.com/axuan65)
 - **LinkedIn**: [Xuan A](https://www.linkedin.com/in/xuan-a-335791379/)
+- **Email**: [xa64350@gmail.com](mailto:xa64350@gmail.com)
 
 > 💬 Always happy to chat about AI products, engineering, or honest feedback — feel free to reach out!
 
