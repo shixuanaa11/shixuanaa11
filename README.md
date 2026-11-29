@@ -18,7 +18,7 @@ I sit somewhere between an **Indie Developer** and an **AI Product Manager** —
 
 ### 🚀 Shipped
 
-- **[Crispix Agent](https://www.crispix.fun/zh)** ✨ — An AI Agent platform built and customized on top of JD's open-source agent framework **JoyAgent-JDGenie**, shipped to production.
+- **[Crispix Agent](https://www.crispix.fun/zh)** ✨ — An AI Agent platform built on top of JD's open-source framework **JoyAgent-JDGenie**, supporting multi-agent collaboration (**Plan-Solve / ReAct** dual modes) for complex tasks and integrated with an AI toolchain for image editing, generation, and OCR.
 
 ---
 
@@ -44,7 +44,7 @@ I sit somewhere between an **Indie Developer** and an **AI Product Manager** —
 - **[SKULint](https://github.com/shixuanaa11/SKU-Lint)** 🔍 —— 用来检测和优化电商商品图合规问题的小工具，**完全免费且开源**。各大平台规则五花八门，市面上一直缺少真正精准排查问题的实用工具，非常欢迎试用、帮我测出 Bug，或直接提 [Issue](https://github.com/shixuanaa11/SKU-Lint/issues) 告诉我还缺什么功能！
 
 #### 🚀 做过的项目
-- **[Crispix Agent](https://www.crispix.fun/zh)** ✨ —— 基于京东开源智能体框架 **JoyAgent-JDGenie** 二次开发并已上线的 AI 智能体平台。
+- **[Crispix Agent](https://www.crispix.fun/zh)** ✨ —— 基于京东开源智能体框架 **JoyAgent-JDGenie** 二次开发的 AI 智能体平台，支持多智能体协作（**Plan-Solve / ReAct** 双模式）完成复杂任务，集成图像编辑、生成、OCR 等 AI 工具链。
 
 > 💬 如果你想聊 AI 产品、技术，或者有任何真诚的反馈，随时欢迎来找我交流！
 
